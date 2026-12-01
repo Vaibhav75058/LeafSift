@@ -1,0 +1,12 @@
+EMPLOYMENT OFFER LETTER
+
+Company: Alpha Technologies
+Employee: Amit Sharma
+Designation: Software Developer
+Annual Salary: INR 600000
+Work Mode: Office
+Location: Noida
+Notice Period: 60 days
+Probation: 6 months
+Health Insurance: Provided
+Joining Bonus: INR 20000

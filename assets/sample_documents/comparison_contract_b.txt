@@ -1,0 +1,8 @@
+PROJECT AGREEMENT
+
+Contract ID: CNT-101
+Version: 1
+Client: Alpha Technologies
+Project: Website Development
+Payment Amount: INR 75000
+Delivery Period: 30 days

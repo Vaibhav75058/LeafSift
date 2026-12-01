@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="64"
+     height="64"
+     viewBox="0 0 64 64">
+
+    <path
+        d="M12 46 Q5 10 56 5 Q60 49 20 51 Z"
+        fill="#91CBA3"
+    />
+
+    <path
+        d="M8 59 Q23 33 46 17"
+        stroke="#D6EADC"
+        stroke-width="4"
+        fill="none"
+        stroke-linecap="round"
+    />
+
+</svg>
