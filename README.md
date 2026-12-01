@@ -1,7 +1,11 @@
 # 🌿 LeafSift
 
 ### AI-Powered Multimodal Document Intelligence & Structured Data Extraction
+## 🌐 Live Demo
 
+[![Launch LeafSift](https://img.shields.io/badge/Launch-LeafSift-245C43?style=for-the-badge&logo=streamlit&logoColor=white)](https://leafsift.streamlit.app/)
+
+**Live Application:** https://leafsift.streamlit.app/
 **Upload. Understand. Extract.**
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
